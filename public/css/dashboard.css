@@ -1,0 +1,155 @@
+:root {
+    --loopin-blue: #7392FF;
+    --loopin-pink: #FF85B3;
+    --bg-gray: #F4F7FE;
+}
+
+.main-wrapper {
+    background-color: var(--bg-gray);
+    min-height: 100vh;
+}
+
+.custom-header {
+    background: white;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--loopin-blue);
+    letter-spacing: -1px;
+}
+
+.search-container {
+    flex: 1;
+    margin: 0 50px;
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 25px;
+    border-radius: 50px;
+    border: 1px solid #E2E8F0;
+    background: #F8FAFC;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-input:focus {
+    border-color: var(--loopin-blue);
+    box-shadow: 0 0 0 3px rgba(115, 146, 255, 0.2);
+}
+
+.blue-nav {
+    background-color: var(--loopin-blue);
+    padding: 10px 0;
+    text-align: center;
+}
+
+.blue-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 25px;
+    text-transform: capitalize;
+}
+
+.hero-section {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-cover: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    right: 15%;
+    transform: translateY(-50%);
+    color: #ffffff;
+    text-align: right;
+}
+
+.hero-text {
+    font-size: 45px;
+    font-weight: 900;
+    line-height: 1;
+    font-style: italic;
+    color: #444;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.img-box {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: #eee;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-name {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: 800;
+    color: #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heart-icon {
+    color: #ddd;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.heart-icon:hover {
+    color: var(--loopin-pink);
+}
